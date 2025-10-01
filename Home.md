@@ -1,1 +1,3 @@
-Welcome to the TravelToTraditional_Korea wiki!
+# TTTK 기록문서입니다. 
+
+^0^
