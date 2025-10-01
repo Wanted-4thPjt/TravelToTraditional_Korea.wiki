@@ -1,5 +1,5 @@
 ```
-GitHub: Dev-Huxley / Discord: 329560360237662208 😊
+GitHub: Dev-Huxley / Discord: 329560360237662208
 ```
 ```
 GitHub: ykd-yang / Discord: 535083370124804106 
